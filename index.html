@@ -36,7 +36,7 @@
       united as wargamers in the Greater Toronto Area."
     </p>
     <div class="btn-group">
-      <a class="btn btn-primary" href="https://www.meetup.com/canucksamuck/" target="_blank" rel="noopener">Join on Meetup</a>
+      <a class="btn btn-primary" href="#join">Join the Group</a>
       <a class="btn btn-secondary" href="#meetings">When We Meet</a>
     </div>
   </div>
@@ -85,7 +85,7 @@
 
     <div class="about-grid">
       <div class="about-card">
-        <h3>Inclusive & Friendly</h3>
+        <h3>Inclusive &amp; Friendly</h3>
         <p>
           New to wargaming? No problem. Our members love teaching games and sharing
           their passion. Everyone starts somewhere, and our community is here to help
@@ -170,21 +170,16 @@
     <p class="section-label">Find Us</p>
     <h2>Monthly <span style="color:var(--gold)">Meet-ups</span></h2>
     <p style="color:var(--sand)">
-      We gather face-to-face every month. Check our Meetup page for the exact date of
-      the next session and any special events.
+      We gather face-to-face on the <strong>4th Saturday of every month</strong>
+      at Forest Hill United Church. Check the calendar below for upcoming dates.
     </p>
 
     <div class="meeting-details">
       <div class="meeting-card">
         <h3>When</h3>
         <p>
-          <strong>Monthly</strong> — typically the <strong>4th Saturday</strong>
-          of each month.<br />
-          Check our
-          <a href="https://www.meetup.com/canucksamuck/events/" target="_blank" rel="noopener">
-            Meetup events page
-          </a>
-          for the current schedule.
+          <strong>4th Saturday</strong> of each month.<br />
+          Doors open around <strong>10 am</strong>; games run into the afternoon.
         </p>
       </div>
 
@@ -210,12 +205,43 @@
       <div class="meeting-card">
         <h3>Getting There</h3>
         <p>
-          The church is accessible by TTC — take the Bathurst bus north from Eglinton
-          Station (Eglinton line) or south from Glencairn Station. Street parking is
-          also available in the neighbourhood.
+          Accessible by TTC — take the Bathurst bus north from Eglinton Station or
+          south from Glencairn Station. Street parking is also available in the
+          neighbourhood.
         </p>
       </div>
     </div>
+
+    <!-- ---- Calendar Widget ---- -->
+    <div class="calendar-wrapper">
+      <div class="cal-panel">
+        <div class="cal-header">
+          <button id="cal-prev" aria-label="Previous month">&#8249;</button>
+          <span id="cal-title"></span>
+          <button id="cal-next" aria-label="Next month">&#8250;</button>
+        </div>
+        <table class="cal-grid" aria-label="Meeting calendar">
+          <thead>
+            <tr>
+              <th scope="col">Su</th><th scope="col">Mo</th><th scope="col">Tu</th>
+              <th scope="col">We</th><th scope="col">Th</th><th scope="col">Fr</th>
+              <th scope="col">Sa</th>
+            </tr>
+          </thead>
+          <tbody id="cal-body"></tbody>
+        </table>
+        <div class="cal-legend">
+          <span class="legend-dot"></span> Monthly Meeting &nbsp;&nbsp;
+          <span class="legend-today"></span> Today
+        </div>
+      </div>
+
+      <div class="upcoming-panel">
+        <h3>Upcoming Meetings</h3>
+        <ul id="upcoming-list"></ul>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -228,16 +254,15 @@
     <h2>Join the Battle Group</h2>
     <p>
       Whether you're a grognard with decades of experience or picking up your first
-      wargame, Canucks Amuck welcomes you. Sign up on Meetup to get notified about
-      upcoming events and start your wargaming journey with us.
+      wargame, Canucks Amuck welcomes you. Just show up on the 4th Saturday —
+      no registration required. Find us on BoardGameGeek or connect on Discord to
+      say hello before your first visit.
     </p>
     <div class="btn-group">
-      <a class="btn btn-primary" href="https://www.meetup.com/canucksamuck/" target="_blank" rel="noopener">
-        Join on Meetup
-      </a>
-      <a class="btn btn-secondary" href="https://boardgamegeek.com/guild/390" target="_blank" rel="noopener">
+      <a class="btn btn-primary" href="https://boardgamegeek.com/guild/390" target="_blank" rel="noopener">
         BGG Guild
       </a>
+      <a class="btn btn-secondary" href="#meetings">See the Schedule</a>
     </div>
   </div>
 </section>
@@ -249,15 +274,9 @@
   <div class="section-inner">
     <p class="section-label">Stay Connected</p>
     <h2>Our <span class="accent">Community</span></h2>
-    <p>Find us across several platforms — join the Discord to find opponents and stay up to date.</p>
+    <p>Find us online — join the Discord to pre-schedule games and stay up to date between meetups.</p>
 
     <div class="links-grid">
-      <a class="link-card" href="https://www.meetup.com/canucksamuck/" target="_blank" rel="noopener">
-        <span class="link-icon">📅</span>
-        <h4>Meetup</h4>
-        <p>RSVP for events and get meeting notifications</p>
-      </a>
-
       <a class="link-card" href="https://boardgamegeek.com/guild/390" target="_blank" rel="noopener">
         <span class="link-icon">🎲</span>
         <h4>BoardGameGeek</h4>
@@ -270,11 +289,11 @@
         <p>News, game recommendations, and GTA wargaming chatter</p>
       </a>
 
-      <a class="link-card" href="https://www.meetup.com/canucksamuck/" target="_blank" rel="noopener">
+      <div class="link-card link-card-plain">
         <span class="link-icon">💬</span>
         <h4>Discord</h4>
-        <p>Pre-schedule games and connect between meetups — link via Meetup page</p>
-      </a>
+        <p>Pre-schedule games and connect between meetups — ask a member for the invite link</p>
+      </div>
     </div>
   </div>
 </section>
@@ -286,8 +305,6 @@
   <p>
     <strong style="color:var(--tan)">Canucks Amuck – Toronto Wargaming Group</strong><br />
     Forest Hill United Church &bull; 2 Wembley Road, Toronto, ON<br />
-    <a href="https://www.meetup.com/canucksamuck/" target="_blank" rel="noopener">meetup.com/canucksamuck</a>
-    &nbsp;&bull;&nbsp;
     <a href="https://boardgamegeek.com/guild/390" target="_blank" rel="noopener">BGG Guild #390</a>
     &nbsp;&bull;&nbsp;
     <a href="https://x.com/canucksamuck" target="_blank" rel="noopener">@canucksamuck</a>
@@ -296,6 +313,114 @@
     Wargaming in Toronto since 2006 &mdash; from old-school ZOCs to the cult of the new.
   </p>
 </footer>
+
+<!-- ======================================================
+     Calendar Script
+====================================================== -->
+<script>
+(function () {
+  const MONTHS = [
+    'January','February','March','April','May','June',
+    'July','August','September','October','November','December'
+  ];
+
+  // Return the date (1-31) of the 4th Saturday in a given year/month (0-indexed month)
+  function fourthSaturday(year, month) {
+    let count = 0;
+    let d = new Date(year, month, 1);
+    while (true) {
+      if (d.getDay() === 6) {
+        count++;
+        if (count === 4) return d.getDate();
+      }
+      d.setDate(d.getDate() + 1);
+    }
+  }
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  let viewYear  = today.getFullYear();
+  let viewMonth = today.getMonth();
+
+  function renderCalendar() {
+    const meetDay   = fourthSaturday(viewYear, viewMonth);
+    const firstDow  = new Date(viewYear, viewMonth, 1).getDay(); // 0=Sun
+    const daysInMo  = new Date(viewYear, viewMonth + 1, 0).getDate();
+
+    document.getElementById('cal-title').textContent =
+      MONTHS[viewMonth] + ' ' + viewYear;
+
+    const tbody = document.getElementById('cal-body');
+    tbody.innerHTML = '';
+
+    let dayNum = 1;
+    for (let row = 0; row < 6; row++) {
+      if (dayNum > daysInMo) break;
+      const tr = document.createElement('tr');
+      for (let col = 0; col < 7; col++) {
+        const td = document.createElement('td');
+        if (row === 0 && col < firstDow) {
+          // empty cell before month starts
+        } else if (dayNum <= daysInMo) {
+          td.textContent = dayNum;
+          const classes = [];
+          if (dayNum === meetDay)
+            classes.push('meeting-day');
+          const thisDate = new Date(viewYear, viewMonth, dayNum);
+          if (thisDate.getTime() === today.getTime())
+            classes.push('today');
+          if (classes.length) td.className = classes.join(' ');
+          if (dayNum === meetDay) td.setAttribute('title', 'Monthly Meeting');
+          dayNum++;
+        }
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  function renderUpcoming() {
+    const list = document.getElementById('upcoming-list');
+    list.innerHTML = '';
+    let y = today.getFullYear(), m = today.getMonth();
+    let count = 0;
+    while (count < 6) {
+      const d    = fourthSaturday(y, m);
+      const date = new Date(y, m, d);
+      if (date >= today) {
+        const li = document.createElement('li');
+        const badge = document.createElement('span');
+        badge.className = 'upcoming-badge';
+        badge.textContent = date.toLocaleDateString('en-CA', { month: 'short', day: 'numeric' });
+        const label = document.createElement('span');
+        label.textContent = date.toLocaleDateString('en-CA', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+        li.appendChild(badge);
+        li.appendChild(label);
+        list.appendChild(li);
+        count++;
+      }
+      m++;
+      if (m > 11) { m = 0; y++; }
+    }
+  }
+
+  document.getElementById('cal-prev').addEventListener('click', function () {
+    viewMonth--;
+    if (viewMonth < 0) { viewMonth = 11; viewYear--; }
+    renderCalendar();
+  });
+
+  document.getElementById('cal-next').addEventListener('click', function () {
+    viewMonth++;
+    if (viewMonth > 11) { viewMonth = 0; viewYear++; }
+    renderCalendar();
+  });
+
+  renderCalendar();
+  renderUpcoming();
+}());
+</script>
 
 </body>
 </html>
